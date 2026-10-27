@@ -15,15 +15,15 @@ I also document real-world technical challenges, implementation decisions, and e
 
 <p align="left">
   <a href="https://github.com/DevHavoc" target="_blank">
-    <img src="https://api.iconify.design/bi:github.svg?color=%236f42c1" alt="github" width="36" height="36"/>
+    <img src="https://api.iconify.design/bi/github.svg?color=%236f42c1" alt="github" width="36" height="36"/>
   </a>
   &nbsp;&nbsp;
   <a href="www.linkedin.com/in/victor-ferreira-guimarães-1066b5300" target="_blank">
-    <img src="https://api.iconify.design/simple-icons:linkedin.svg?color=%230A66C2" alt="linkedin" width="36" height="36"/>
+    <img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%230A66C2" alt="linkedin" width="36" height="36"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/DevHavoc/Practical-Portifolio-documentation" target="_blank">
-    <img src="https://api.iconify.design/material-symbols:menu-book-outline.svg?color=%23512BD4" alt="portfolio" width="36" height="36"/>
+    <img src="https://api.iconify.design/material-symbols/menu-book-outline.svg?color=%23512BD4" alt="portfolio" width="36" height="36"/>
   </a>
 </p>
 
@@ -60,9 +60,9 @@ I also document real-world technical challenges, implementation decisions, and e
 <p valign="middle">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt="dotnet" width="40" height="40"/>
-  <img src="https://api.iconify.design/simple-icons:dotnet.svg?color=%23512BD4" alt="aspnetcore" width="40" height="40"/>
-  <img src="https://api.iconify.design/material-symbols:schema-outline.svg?color=%23512BD4" alt="clean-architecture" width="40" height="40"/>
-  <img src="https://api.iconify.design/material-symbols:code-blocks-outline.svg?color=%23512BD4" alt="solid" width="40" height="40"/>
+  <img src="https://api.iconify.design/simple-icons/dotnet.svg?color=%23512BD4" alt="aspnetcore" width="40" height="40"/>
+  <img src="https://api.iconify.design/material-symbols/schema-outline.svg?color=%23512BD4" alt="clean-architecture" width="40" height="40"/>
+  <img src="https://api.iconify.design/material-symbols/code-blocks-outline.svg?color=%23512BD4" alt="solid" width="40" height="40"/>
 </p>
 
 ### 🗄️ Databases & Data
@@ -71,30 +71,30 @@ I also document real-world technical challenges, implementation decisions, and e
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="sqlserver" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" alt="pyspark" width="40" height="40"/>
-  <img src="https://api.iconify.design/simple-icons:microsoftexcel.svg?color=%23107C41" alt="excel" width="40" height="40"/>
+  <img src="https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23107C41" alt="excel" width="40" height="40"/>
 </p>
 
 ### 🤖 AI, ML & Programming
 <p valign="middle">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="pytorch" width="40" height="40"/>
-  <img src="https://api.iconify.design/simple-icons:django.svg?color=%2344B78B" alt="django" width="40" height="40"/>
-  <img src="https://api.iconify.design/simple-icons:openai.svg?color=%2310A37F" alt="chatgpt" width="40" height="40"/>
-  <img src="https://api.iconify.design/octicon:copilot-24.svg?color=%236f42c1" alt="github-copilot" width="40" height="40"/>
-  <img src="https://api.iconify.design/simple-icons:anthropic.svg?color=%23D97706" alt="claude" width="40" height="40"/>
+  <img src="https://api.iconify.design/simple-icons/django.svg?color=%2344B78B" alt="django" width="40" height="40"/>
+  <img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" alt="chatgpt" width="40" height="40"/>
+  <img src="https://api.iconify.design/octicon/copilot-24.svg?color=%236f42c1" alt="github-copilot" width="40" height="40"/>
+  <img src="https://api.iconify.design/simple-icons/anthropic.svg?color=%23D97706" alt="claude" width="40" height="40"/>
 </p>
 
 ### 🌐 Frontend & Enterprise UI
 <p valign="middle">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://api.iconify.design/simple-icons:sap.svg?color=%230FA153" alt="sapui5" width="40" height="40"/>
+  <img src="https://api.iconify.design/simple-icons/sap.svg?color=%230FA153" alt="sapui5" width="40" height="40"/>
 </p>
 
 ### ☁️ Cloud & Developer Tools
 <p valign="middle">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="azure" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  <img src="https://api.iconify.design/bi:github.svg?color=%236f42c1" alt="github" width="40" height="40"/>
+  <img src="https://api.iconify.design/bi/github.svg?color=%236f42c1" alt="github" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="visualstudio" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" alt="swagger" width="40" height="40"/>
