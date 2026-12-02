@@ -7,7 +7,7 @@ I build **scalable REST APIs**, **reliable backend systems**, and **data-driven 
 I’m focused on the **C#/.NET ecosystem, Clean Architecture, cloud technologies, databases, and engineering problem-solving**.
 
 I enjoy understanding systems beyond individual pieces of code — from request flow and business logic to persistence, infrastructure, and deployment.  
-I also document real-world technical challenges, implementation decisions, and engineering lessons in my **[Practical Engineering Portfolio](https://github.com/DevHavoc/Practical-Portifolio-documentation)**.
+I also document real-world technical challenges, implementation decisions, and engineering lessons in my **[Practical Engineering Portfolio](https://github.com/DevHavoc/Practical-Portfolio-documentation)**.
 
 ---
 
@@ -18,11 +18,11 @@ I also document real-world technical challenges, implementation decisions, and e
     <img src="https://api.iconify.design/bi/github.svg?color=%236f42c1" alt="github" width="36" height="36"/>
   </a>
   &nbsp;&nbsp;
-  <a href="www.linkedin.com/in/victor-ferreira-guimarães-1066b5300" target="_blank">
+  <a href="https://www.linkedin.com/in/victor-ferreira-guimar%C3%A3es-1066b5300/" target="_blank">
     <img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%230A66C2" alt="linkedin" width="36" height="36"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/DevHavoc/Practical-Portifolio-documentation" target="_blank">
+  <a href="https://github.com/DevHavoc/Practical-Portfolio-documentation" target="_blank">
     <img src="https://api.iconify.design/material-symbols/menu-book-outline.svg?color=%23512BD4" alt="portfolio" width="36" height="36"/>
   </a>
 </p>
@@ -31,11 +31,11 @@ I also document real-world technical challenges, implementation decisions, and e
 
 ## Engineering Architecture Domains📂
 
-* 🧠 [backend](https://github.com/DevHavoc/Practical-Portifolio-documentation/tree/Portfolio/docs/01-backend)
-* 🗄️ [data](https://github.com/DevHavoc/Practical-Portifolio-documentation/tree/Portfolio/docs/02-data)
-* 🛡️ [security](https://github.com/DevHavoc/Practical-Portifolio-documentation/tree/Portfolio/docs/03-security)
-* 🌐 [frontend](https://github.com/DevHavoc/Practical-Portifolio-documentation/tree/Portfolio/docs/04-frontend)
-* ☁️ [cloud](https://github.com/DevHavoc/Practical-Portifolio-documentation/tree/Portfolio/docs/05-cloud)
+* 🧠 [backend](https://github.com/DevHavoc/Practical-Portfolio-documentation/tree/Portfolio/docs/01-backend)
+* 🗄️ [data](https://github.com/DevHavoc/Practical-Portfolio-documentation/tree/Portfolio/docs/02-data)
+* 🛡️ [security](https://github.com/DevHavoc/Practical-Portfolio-documentation/tree/Portfolio/docs/03-security)
+* 🌐 [frontend](https://github.com/DevHavoc/Practical-Portfolio-documentation/tree/Portfolio/docs/04-frontend)
+* ☁️ [cloud](https://github.com/DevHavoc/Practical-Portfolio-documentation/tree/Portfolio/docs/05-cloud)
 
 ---
 
