@@ -11,7 +11,7 @@ I also document real-world technical challenges, implementation decisions, and e
 
 ---
 
-## 🌐 Where to find me
+##  Where to find me
 
 <p align="left">
   <a href="https://github.com/DevHavoc" target="_blank">
@@ -29,7 +29,7 @@ I also document real-world technical challenges, implementation decisions, and e
 
 ---
 
-## 📂 Engineering Architecture Domains
+## Engineering Architecture Domains📂
 
 * 🧠 [backend](https://github.com/DevHavoc/Practical-Portifolio-documentation/tree/Portfolio/docs/01-backend)
 * 🗄️ [data](https://github.com/DevHavoc/Practical-Portifolio-documentation/tree/Portfolio/docs/02-data)
@@ -39,7 +39,7 @@ I also document real-world technical challenges, implementation decisions, and e
 
 ---
 
-## 🧠 What I do
+## What I do🧠 
 
 - 🏗️ **Design and develop RESTful APIs** using Clean Architecture
 - ⚡ **Build backend systems** with C#, .NET, ASP.NET Core, and Entity Framework Core
@@ -54,7 +54,7 @@ I also document real-world technical challenges, implementation decisions, and e
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack🛠️ 
 
 ### ⚙️ Backend & Architecture
 <p valign="middle">
@@ -101,9 +101,9 @@ I also document real-world technical challenges, implementation decisions, and e
 </p>
 ---
 
-## 🔎 How I Approach Engineering Problems
+## How I Approach Engineering Problems
 
-I prefer to investigate a problem through the complete system flow rather than focusing only on the visible symptom:
+I usually prefer to investigate a problem through the complete system flow rather than focusing only on the visible symptom:
 
 ```text
 Frontend
