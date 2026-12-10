@@ -102,7 +102,11 @@ I also document real-world technical challenges, implementation decisions, and e
 
 ### 🧪 QA Stack
 
-**Functional Testing** · **Behavior-Driven Development (BDD)** · **Gherkin**
+<p valign="middle">
+  <img src="https://api.iconify.design/material-symbols/fact-check-outline.svg?color=%23512BD4" alt="Functional Testing" title="Functional Testing" width="40" height="40"/>
+  <img src="https://api.iconify.design/material-symbols/account-tree-outline.svg?color=%236F42C1" alt="Behavior-Driven Development (BDD)" title="Behavior-Driven Development (BDD)" width="40" height="40"/>
+  <img src="https://api.iconify.design/simple-icons/cucumber.svg?color=%231FA463" alt="Gherkin" title="Gherkin" width="40" height="40"/>
+</p>
 
 [QA & BDD Engineering Playbook](https://github.com/DevHavoc/Practical-Portfolio-documentation/blob/Portfolio/docs/QA/qa-bdd-engineering-playbook.md)
 
