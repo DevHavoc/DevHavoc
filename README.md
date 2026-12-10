@@ -99,6 +99,13 @@ I also document real-world technical challenges, implementation decisions, and e
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" alt="swagger" width="40" height="40"/>
 </p>
+
+### 🧪 QA Stack
+
+**Functional Testing** · **Behavior-Driven Development (BDD)** · **Gherkin**
+
+[QA & BDD Engineering Playbook](https://github.com/DevHavoc/Practical-Portfolio-documentation/blob/Portfolio/docs/QA/qa-bdd-engineering-playbook.md)
+
 ---
 
 ## How I Approach Engineering Problems
